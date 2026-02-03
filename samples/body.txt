@@ -1,0 +1,9 @@
+﻿Hello,
+
+Your account has been limited due to suspicious activity.
+Verify your account immediately to avoid permanent suspension:
+
+https://secure-update-account.example.xyz/login?session=123
+
+Thank you,
+PayPal Team

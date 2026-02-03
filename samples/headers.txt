@@ -1,0 +1,12 @@
+﻿From: "PayPal Support" <service@paypa1.com>
+To: user@example.com
+Subject: Urgent: Account Limited - Verify Now
+Date: Tue, 03 Feb 2026 04:00:00 +0100
+Return-Path: <bounce@mailer.bad-domain.ru>
+Reply-To: helpdesk@paypa1.com
+Received: from unknown (HELO mail.bad-domain.ru) (185.220.101.35)
+Authentication-Results: mx.google.com;
+       spf=fail (google.com: domain of bounce@mailer.bad-domain.ru does not designate 185.220.101.35 as permitted sender)
+       dkim=none
+       dmarc=fail
+
